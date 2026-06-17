@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Greatness Score — Titans FC</title>
+<link rel="icon" href="assets/crest.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head><body>
+<header class="site"><div class="wrap nav">
+ <a class="brand" href="index.html"><img class="crest" src="assets/crest.png" alt="Chandler Prep crest"><span class="mark">Titans FC</span></a>
+ <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+ <nav class="menu" id="menu"></nav>
+</div></header>
+<section class="hero" style="padding:54px 0 36px">
+  <div class="wrap"><div class="eyebrow">Every Titan, ranked</div>
+  <h1 style="font-size:clamp(34px,7vw,64px)">Greatness Score</h1>
+  <div class="sub muted">Goals &times; 4 + assists &times; 3, scaled so the greatest Titan = 100.</div></div></section>
+<section class="section" style="padding-top:38px"><div class="wrap"><div id="greatness-full"></div></div></section>
+<footer class="site"><div class="wrap"><nav class="footlinks" id="footlinks"></nav><div class="footnote">Chandler Prep · Boys Soccer · Go Titans</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/config.js"></script><script src="assets/app.js"></script>
+<script>TitansPage.greatness();</script>
+</body></html>

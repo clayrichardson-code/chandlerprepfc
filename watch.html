@@ -1,23 +1,21 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Watch — Titans FC</title>
+<link rel="icon" href="assets/crest.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head><body>
 <header class="site"><div class="wrap nav">
- <a class="brand" href="index.html"><span class="mark">TITANS</span><span class="dot"></span><span class="mark">FC</span></a>
+ <a class="brand" href="index.html"><img class="crest" src="assets/crest.png" alt="Chandler Prep crest"><span class="mark">Titans FC</span></a>
  <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
- <nav class="menu" id="menu">
-   <a href="index.html">Home</a><a href="matches.html">Matches</a><a href="roster.html">Roster</a>
-   <a href="honor-roll.html">Honor Roll</a><a href="watch.html" aria-current="page">Watch</a><a href="sponsors.html">Sponsors</a>
- </nav>
+ <nav class="menu" id="menu"></nav>
 </div></header>
-<section class="section" style="padding-top:48px"><div class="wrap">
+<section class="section" style="padding-top:46px"><div class="wrap">
   <div class="sec-head"><div><div class="eyebrow">Matchday</div><h2>Watch live</h2></div></div>
   <div id="watch"></div>
 </div></section>
-<footer class="site"><div class="wrap row"><span class="disp">VERUM · BONUM · PULCHRUM</span><span>Go Titans</span></div></footer>
+<footer class="site"><div class="wrap"><nav class="footlinks" id="footlinks"></nav><div class="footnote">Chandler Prep · Boys Soccer · Go Titans</div></div></footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="assets/config.js"></script><script src="assets/app.js"></script>
 <script>TitansPage.watch();</script>

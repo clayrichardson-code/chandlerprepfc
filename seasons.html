@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seasons — Titans FC</title>
+<link rel="icon" href="assets/crest.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head><body>
+<header class="site"><div class="wrap nav">
+ <a class="brand" href="index.html"><img class="crest" src="assets/crest.png" alt="Chandler Prep crest"><span class="mark">Titans FC</span></a>
+ <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+ <nav class="menu" id="menu"></nav>
+</div></header>
+<section class="section" style="padding-top:46px"><div class="wrap">
+  <div class="sec-head"><div><div class="eyebrow">Year by year</div><h2>Seasons</h2></div>
+    <select class="yearselect" id="year-pick" aria-label="Pick a season"></select></div>
+  <div id="season-record"></div>
+  <div id="season-players"></div>
+</div></section>
+<footer class="site"><div class="wrap"><nav class="footlinks" id="footlinks"></nav><div class="footnote">Chandler Prep · Boys Soccer · Go Titans</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/config.js"></script><script src="assets/app.js"></script>
+<script>TitansPage.seasons();</script>
+</body></html>
