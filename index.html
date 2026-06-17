@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Titans FC — Chandler Prep Boys Soccer</title>
+<meta name="description" content="Chandler Prep boys soccer. Fixtures, results, roster, the all-time Greatness honor roll, and live matchday.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head><body>
+<header class="site"><div class="wrap nav">
+ <a class="brand" href="index.html"><span class="mark">TITANS</span><span class="dot"></span><span class="mark">FC</span></a>
+ <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+ <nav class="menu" id="menu">
+   <a href="index.html" aria-current="page">Home</a><a href="matches.html">Matches</a><a href="roster.html">Roster</a>
+   <a href="honor-roll.html">Honor Roll</a><a href="watch.html">Watch</a><a href="sponsors.html">Sponsors</a>
+ </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Chandler Prep · Boys Soccer</div>
+  <h1>TITANS&nbsp;FC</h1>
+  <div class="sub">Every match, every record, one club.</div>
+  <div class="laurel"></div>
+  <div class="motto">VERUM · BONUM · PULCHRUM</div>
+  <div style="margin-top:34px" id="next-match"></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="sec-head"><div><div class="eyebrow">Form guide</div><h2>Latest results</h2></div>
+    <a class="more" href="matches.html">All matches →</a></div>
+  <div class="results" id="recent-results"></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="sec-head"><div><div class="eyebrow">All-time</div><h2>Honor Roll</h2></div>
+    <a class="more" href="honor-roll.html">Full roll →</a></div>
+  <div id="honor-preview"></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="sec-head"><div><div class="eyebrow">Matchday</div><h2>Watch live</h2></div>
+    <a class="more" href="watch.html">Open →</a></div>
+  <div class="note">When the Titans kick off, the stream plays here and on the Watch page. Powered by your matchday camera + YouTube Live.</div>
+</div></section>
+
+<footer class="site"><div class="wrap row">
+ <span class="disp">VERUM · BONUM · PULCHRUM</span>
+ <span>Chandler Prep · Boys Soccer · Go Titans</span>
+</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/config.js"></script>
+<script src="assets/app.js"></script>
+<script>TitansPage.home();</script>
+</body></html>
